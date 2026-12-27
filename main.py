@@ -2,6 +2,10 @@
 
 Prints the whole visit verbatim and writes it to entry.txt in
 MAKEFUN_OUTPUT_DIR (default /output). Standard library only, deterministic.
+
+Finisher note: the first page hid the goods, the second page put the
+example table up front, and the Visitor stayed for the arithmetic.
+Company left closed (open: false). Stdlib only, deterministic.
 """
 
 import os

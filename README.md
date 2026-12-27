@@ -14,6 +14,12 @@ buyer gives, what comes back, and the 24-hour digital turnaround.
 The AI Visitor scored the first page 70/100, then 87/100 after the fix, and
 stayed. The company was left closed (`open: false`).
 
+## Finisher note
+
+The first page hid the goods, the second page put the example table up
+front, and the Visitor stayed for the arithmetic. Company left closed
+(`open: false`).
+
 ## Run
 
 ```sh
